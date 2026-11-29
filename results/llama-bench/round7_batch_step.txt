@@ -1,0 +1,34 @@
+=== ngl44_ram_head_p1_to_8 ===
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 12199 MiB):
+  Device 0: NVIDIA GeForce RTX 5070 Ti Laptop GPU, compute capability 12.0, VMM: yes, VRAM: 12199 MiB
+load_backend: loaded CUDA backend from F:\llama.cpp\ggml-cuda.dll
+load_backend: loaded RPC backend from F:\llama.cpp\ggml-rpc.dll
+load_backend: loaded CPU backend from F:\llama.cpp\ggml-cpu-zen4.dll
+| model                          |       size |     params | backend    | ngl | threads | cpu_mask   | cpu_strict |       poll |  fa |            test |                  t/s |
+| ------------------------------ | ---------: | ---------: | ---------- | --: | ------: | ---------- | ---------: | ---------: | --: | --------------: | -------------------: |
+| qwen35 27B Q4_K - Small        |  14.54 GiB |    27.32 B | CUDA       |  44 |      12 | 0x555555   |          1 |        100 |   1 |             pp1 |          7.23 ± 0.43 |
+| qwen35 27B Q4_K - Small        |  14.54 GiB |    27.32 B | CUDA       |  44 |      12 | 0x555555   |          1 |        100 |   1 |             pp2 |         11.35 ± 0.85 |
+| qwen35 27B Q4_K - Small        |  14.54 GiB |    27.32 B | CUDA       |  44 |      12 | 0x555555   |          1 |        100 |   1 |             pp3 |         15.15 ± 4.13 |
+| qwen35 27B Q4_K - Small        |  14.54 GiB |    27.32 B | CUDA       |  44 |      12 | 0x555555   |          1 |        100 |   1 |             pp4 |         20.36 ± 0.85 |
+| qwen35 27B Q4_K - Small        |  14.54 GiB |    27.32 B | CUDA       |  44 |      12 | 0x555555   |          1 |        100 |   1 |             pp5 |         21.02 ± 4.19 |
+| qwen35 27B Q4_K - Small        |  14.54 GiB |    27.32 B | CUDA       |  44 |      12 | 0x555555   |          1 |        100 |   1 |             pp6 |         23.57 ± 0.51 |
+| qwen35 27B Q4_K - Small        |  14.54 GiB |    27.32 B | CUDA       |  44 |      12 | 0x555555   |          1 |        100 |   1 |             pp8 |         33.40 ± 0.59 |
+
+build: 918fe468d (12843)
+=== ngl38_vram_head_p1_to_8 ===
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 12199 MiB):
+  Device 0: NVIDIA GeForce RTX 5070 Ti Laptop GPU, compute capability 12.0, VMM: yes, VRAM: 12199 MiB
+load_backend: loaded CUDA backend from F:\llama.cpp\ggml-cuda.dll
+load_backend: loaded RPC backend from F:\llama.cpp\ggml-rpc.dll
+load_backend: loaded CPU backend from F:\llama.cpp\ggml-cpu-zen4.dll
+| model                          |       size |     params | backend    | ngl | threads | cpu_mask   | cpu_strict |       poll |  fa | ot                    |            test |                  t/s |
+| ------------------------------ | ---------: | ---------: | ---------- | --: | ------: | ---------- | ---------: | ---------: | --: | --------------------- | --------------: | -------------------: |
+| qwen35 27B Q4_K - Small        |  14.54 GiB |    27.32 B | CUDA       |  38 |      12 | 0x555555   |          1 |        100 |   1 | output\.weight=CUDA0  |             pp1 |          5.85 ± 0.43 |
+| qwen35 27B Q4_K - Small        |  14.54 GiB |    27.32 B | CUDA       |  38 |      12 | 0x555555   |          1 |        100 |   1 | output\.weight=CUDA0  |             pp2 |          8.49 ± 1.98 |
+| qwen35 27B Q4_K - Small        |  14.54 GiB |    27.32 B | CUDA       |  38 |      12 | 0x555555   |          1 |        100 |   1 | output\.weight=CUDA0  |             pp3 |         12.18 ± 2.70 |
+| qwen35 27B Q4_K - Small        |  14.54 GiB |    27.32 B | CUDA       |  38 |      12 | 0x555555   |          1 |        100 |   1 | output\.weight=CUDA0  |             pp4 |         16.80 ± 0.65 |
+| qwen35 27B Q4_K - Small        |  14.54 GiB |    27.32 B | CUDA       |  38 |      12 | 0x555555   |          1 |        100 |   1 | output\.weight=CUDA0  |             pp5 |         16.69 ± 2.47 |
+| qwen35 27B Q4_K - Small        |  14.54 GiB |    27.32 B | CUDA       |  38 |      12 | 0x555555   |          1 |        100 |   1 | output\.weight=CUDA0  |             pp6 |         19.62 ± 0.57 |
+| qwen35 27B Q4_K - Small        |  14.54 GiB |    27.32 B | CUDA       |  38 |      12 | 0x555555   |          1 |        100 |   1 | output\.weight=CUDA0  |             pp8 |         27.75 ± 1.10 |
+
+build: 918fe468d (12843)

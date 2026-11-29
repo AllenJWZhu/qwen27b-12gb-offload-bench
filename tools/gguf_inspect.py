@@ -47,7 +47,7 @@ def main():
         else:
             key = name
         groups[key] = groups.get(key, 0) + (end - off)
-    mtp_blocks = {b for b, names in block_tensors.items() if all('.nextn.' in n for n in names)}
+    mtp_blocks = {b for b, names in block_tensors.items() if any('.nextn.' in n for n in names)}
     arch = kv.get('general.architecture')
     print(f'file: {path}\nversion: {version}  tensors: {n_tensors}  arch: {arch}  name: {kv.get("general.name")}')
     for k, v in kv.items():
