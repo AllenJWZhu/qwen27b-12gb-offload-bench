@@ -1,0 +1,126 @@
+=== ngl 30 ===
+.\llama-bench.exe : ggml_cuda_init: found 1 CUDA devices (Total VRAM: 12199 MiB):
+At line:3 char:3
++   .\llama-bench.exe -m $m -ngl $n -fa 1 -p 512 -n 128 -r 3 2>&1 | Tee ...
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (ggml_cuda_init:...AM: 12199 MiB)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  Device 0: NVIDIA GeForce RTX 5070 Ti Laptop GPU, compute capability 12.0, VMM: yes, VRAM: 12199 MiB
+load_backend: loaded CUDA backend from F:\llama.cpp\ggml-cuda.dll
+load_backend: loaded RPC backend from F:\llama.cpp\ggml-rpc.dll
+load_backend: loaded CPU backend from F:\llama.cpp\ggml-cpu-zen4.dll
+| model                          |       size |     params | backend    | ngl |  fa |            test |                  t/s |
+| ------------------------------ | ---------: | ---------: | ---------- | --: | --: | --------------: | -------------------: |
+| qwen35 27B Q4_K - Small        |  14.54 GiB |    27.32 B | CUDA       |  30 |   1 |           pp512 |       440.40 ± 26.24 |
+| qwen35 27B Q4_K - Small        |  14.54 GiB |    27.32 B | CUDA       |  30 |   1 |           tg128 |          4.60 ± 0.06 |
+
+build: 918fe468d (12843)
+=== ngl 40 ===
+.\llama-bench.exe : ggml_cuda_init: found 1 CUDA devices (Total VRAM: 12199 MiB):
+At line:3 char:3
++   .\llama-bench.exe -m $m -ngl $n -fa 1 -p 512 -n 128 -r 3 2>&1 | Tee ...
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (ggml_cuda_init:...AM: 12199 MiB)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  Device 0: NVIDIA GeForce RTX 5070 Ti Laptop GPU, compute capability 12.0, VMM: yes, VRAM: 12199 MiB
+load_backend: loaded CUDA backend from F:\llama.cpp\ggml-cuda.dll
+load_backend: loaded RPC backend from F:\llama.cpp\ggml-rpc.dll
+load_backend: loaded CPU backend from F:\llama.cpp\ggml-cpu-zen4.dll
+| model                          |       size |     params | backend    | ngl |  fa |            test |                  t/s |
+| ------------------------------ | ---------: | ---------: | ---------- | --: | --: | --------------: | -------------------: |
+| qwen35 27B Q4_K - Small        |  14.54 GiB |    27.32 B | CUDA       |  40 |   1 |           pp512 |       501.50 ± 32.78 |
+| qwen35 27B Q4_K - Small        |  14.54 GiB |    27.32 B | CUDA       |  40 |   1 |           tg128 |          5.47 ± 0.44 |
+
+build: 918fe468d (12843)
+=== ngl 45 ===
+.\llama-bench.exe : ggml_cuda_init: found 1 CUDA devices (Total VRAM: 12199 MiB):
+At line:3 char:3
++   .\llama-bench.exe -m $m -ngl $n -fa 1 -p 512 -n 128 -r 3 2>&1 | Tee ...
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (ggml_cuda_init:...AM: 12199 MiB)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  Device 0: NVIDIA GeForce RTX 5070 Ti Laptop GPU, compute capability 12.0, VMM: yes, VRAM: 12199 MiB
+load_backend: loaded CUDA backend from F:\llama.cpp\ggml-cuda.dll
+load_backend: loaded RPC backend from F:\llama.cpp\ggml-rpc.dll
+load_backend: loaded CPU backend from F:\llama.cpp\ggml-cpu-zen4.dll
+| model                          |       size |     params | backend    | ngl |  fa |            test |                  t/s |
+| ------------------------------ | ---------: | ---------: | ---------- | --: | --: | --------------: | -------------------: |
+| qwen35 27B Q4_K - Small        |  14.54 GiB |    27.32 B | CUDA       |  45 |   1 |           pp512 |       547.67 ± 17.17 |
+| qwen35 27B Q4_K - Small        |  14.54 GiB |    27.32 B | CUDA       |  45 |   1 |           tg128 |          6.82 ± 0.09 |
+
+build: 918fe468d (12843)
+=== ngl 50 ===
+.\llama-bench.exe : ggml_cuda_init: found 1 CUDA devices (Total VRAM: 12199 MiB):
+At line:3 char:3
++   .\llama-bench.exe -m $m -ngl $n -fa 1 -p 512 -n 128 -r 3 2>&1 | Tee ...
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (ggml_cuda_init:...AM: 12199 MiB)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  Device 0: NVIDIA GeForce RTX 5070 Ti Laptop GPU, compute capability 12.0, VMM: yes, VRAM: 12199 MiB
+load_backend: loaded CUDA backend from F:\llama.cpp\ggml-cuda.dll
+load_backend: loaded RPC backend from F:\llama.cpp\ggml-rpc.dll
+load_backend: loaded CPU backend from F:\llama.cpp\ggml-cpu-zen4.dll
+| model                          |       size |     params | backend    | ngl |  fa |            test |                  t/s |
+| ------------------------------ | ---------: | ---------: | ---------- | --: | --: | --------------: | -------------------: |
+| qwen35 27B Q4_K - Small        |  14.54 GiB |    27.32 B | CUDA       |  50 |   1 |           pp512 |         64.04 ± 0.28 |
+| qwen35 27B Q4_K - Small        |  14.54 GiB |    27.32 B | CUDA       |  50 |   1 |           tg128 |          5.86 ± 0.31 |
+
+build: 918fe468d (12843)
+=== ngl 55 ===
+.\llama-bench.exe : ggml_cuda_init: found 1 CUDA devices (Total VRAM: 12199 MiB):
+At line:3 char:3
++   .\llama-bench.exe -m $m -ngl $n -fa 1 -p 512 -n 128 -r 3 2>&1 | Tee ...
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (ggml_cuda_init:...AM: 12199 MiB)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  Device 0: NVIDIA GeForce RTX 5070 Ti Laptop GPU, compute capability 12.0, VMM: yes, VRAM: 12199 MiB
+load_backend: loaded CUDA backend from F:\llama.cpp\ggml-cuda.dll
+load_backend: loaded RPC backend from F:\llama.cpp\ggml-rpc.dll
+load_backend: loaded CPU backend from F:\llama.cpp\ggml-cpu-zen4.dll
+| model                          |       size |     params | backend    | ngl |  fa |            test |                  t/s |
+| ------------------------------ | ---------: | ---------: | ---------- | --: | --: | --------------: | -------------------: |
+| qwen35 27B Q4_K - Small        |  14.54 GiB |    27.32 B | CUDA       |  55 |   1 |           pp512 |         61.38 ± 0.87 |
+| qwen35 27B Q4_K - Small        |  14.54 GiB |    27.32 B | CUDA       |  55 |   1 |           tg128 |          2.77 ± 0.16 |
+
+build: 918fe468d (12843)
+=== ngl 60 ===
+.\llama-bench.exe : ggml_cuda_init: found 1 CUDA devices (Total VRAM: 12199 MiB):
+At line:3 char:3
++   .\llama-bench.exe -m $m -ngl $n -fa 1 -p 512 -n 128 -r 3 2>&1 | Tee ...
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (ggml_cuda_init:...AM: 12199 MiB)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  Device 0: NVIDIA GeForce RTX 5070 Ti Laptop GPU, compute capability 12.0, VMM: yes, VRAM: 12199 MiB
+load_backend: loaded CUDA backend from F:\llama.cpp\ggml-cuda.dll
+load_backend: loaded RPC backend from F:\llama.cpp\ggml-rpc.dll
+load_backend: loaded CPU backend from F:\llama.cpp\ggml-cpu-zen4.dll
+| model                          |       size |     params | backend    | ngl |  fa |            test |                  t/s |
+| ------------------------------ | ---------: | ---------: | ---------- | --: | --: | --------------: | -------------------: |
+| qwen35 27B Q4_K - Small        |  14.54 GiB |    27.32 B | CUDA       |  60 |   1 |           pp512 |         71.69 ± 2.01 |
+| qwen35 27B Q4_K - Small        |  14.54 GiB |    27.32 B | CUDA       |  60 |   1 |           tg128 |          2.12 ± 0.01 |
+
+build: 918fe468d (12843)
+=== ngl 99 ===
+.\llama-bench.exe : ggml_cuda_init: found 1 CUDA devices (Total VRAM: 12199 MiB):
+At line:3 char:3
++   .\llama-bench.exe -m $m -ngl $n -fa 1 -p 512 -n 128 -r 3 2>&1 | Tee ...
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (ggml_cuda_init:...AM: 12199 MiB)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  Device 0: NVIDIA GeForce RTX 5070 Ti Laptop GPU, compute capability 12.0, VMM: yes, VRAM: 12199 MiB
+load_backend: loaded CUDA backend from F:\llama.cpp\ggml-cuda.dll
+load_backend: loaded RPC backend from F:\llama.cpp\ggml-rpc.dll
+load_backend: loaded CPU backend from F:\llama.cpp\ggml-cpu-zen4.dll
+| model                          |       size |     params | backend    | ngl |  fa |            test |                  t/s |
+| ------------------------------ | ---------: | ---------: | ---------- | --: | --: | --------------: | -------------------: |
+| qwen35 27B Q4_K - Small        |  14.54 GiB |    27.32 B | CUDA       |  99 |   1 |           pp512 |         68.84 ± 1.65 |
+| qwen35 27B Q4_K - Small        |  14.54 GiB |    27.32 B | CUDA       |  99 |   1 |           tg128 |          1.65 ± 0.02 |
+
+build: 918fe468d (12843)

@@ -1,0 +1,45 @@
+.\llama-bench.exe : ggml_cuda_init: found 1 CUDA devices (Total VRAM: 12199 MiB):
+At line:1 char:1
++ .\llama-bench.exe -m $m -ngl 45,46,47,48,49 -t 8,12,16 -fa 1 -p 512 - ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (ggml_cuda_init:...AM: 12199 MiB)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  Device 0: NVIDIA GeForce RTX 5070 Ti Laptop GPU, compute capability 12.0, VMM: yes, VRAM: 12199 MiB
+load_backend: loaded CUDA backend from F:\llama.cpp\ggml-cuda.dll
+load_backend: loaded RPC backend from F:\llama.cpp\ggml-rpc.dll
+load_backend: loaded CPU backend from F:\llama.cpp\ggml-cpu-zen4.dll
+| model                          |       size |     params | backend    | ngl | threads |  fa |            test |                  t/s |
+| ------------------------------ | ---------: | ---------: | ---------- | --: | ------: | --: | --------------: | -------------------: |
+| qwen35 27B Q4_K - Small        |  14.54 GiB |    27.32 B | CUDA       |  45 |       8 |   1 |           pp512 |        519.03 ± 4.44 |
+| qwen35 27B Q4_K - Small        |  14.54 GiB |    27.32 B | CUDA       |  45 |       8 |   1 |           tg128 |          6.09 ± 0.88 |
+| qwen35 27B Q4_K - Small        |  14.54 GiB |    27.32 B | CUDA       |  45 |      12 |   1 |           pp512 |        626.60 ± 4.91 |
+| qwen35 27B Q4_K - Small        |  14.54 GiB |    27.32 B | CUDA       |  45 |      12 |   1 |           tg128 |          5.75 ± 1.11 |
+| qwen35 27B Q4_K - Small        |  14.54 GiB |    27.32 B | CUDA       |  45 |      16 |   1 |           pp512 |       443.08 ± 20.65 |
+| qwen35 27B Q4_K - Small        |  14.54 GiB |    27.32 B | CUDA       |  45 |      16 |   1 |           tg128 |          5.30 ± 0.83 |
+| qwen35 27B Q4_K - Small        |  14.54 GiB |    27.32 B | CUDA       |  46 |       8 |   1 |           pp512 |         71.75 ± 2.10 |
+| qwen35 27B Q4_K - Small        |  14.54 GiB |    27.32 B | CUDA       |  46 |       8 |   1 |           tg128 |          6.38 ± 0.24 |
+| qwen35 27B Q4_K - Small        |  14.54 GiB |    27.32 B | CUDA       |  46 |      12 |   1 |           pp512 |        524.39 ± 5.74 |
+| qwen35 27B Q4_K - Small        |  14.54 GiB |    27.32 B | CUDA       |  46 |      12 |   1 |           tg128 |          5.55 ± 0.84 |
+| qwen35 27B Q4_K - Small        |  14.54 GiB |    27.32 B | CUDA       |  46 |      16 |   1 |           pp512 |       496.41 ± 10.60 |
+| qwen35 27B Q4_K - Small        |  14.54 GiB |    27.32 B | CUDA       |  46 |      16 |   1 |           tg128 |          5.48 ± 0.85 |
+| qwen35 27B Q4_K - Small        |  14.54 GiB |    27.32 B | CUDA       |  47 |       8 |   1 |           pp512 |         66.43 ± 0.49 |
+| qwen35 27B Q4_K - Small        |  14.54 GiB |    27.32 B | CUDA       |  47 |       8 |   1 |           tg128 |          6.81 ± 0.24 |
+| qwen35 27B Q4_K - Small        |  14.54 GiB |    27.32 B | CUDA       |  47 |      12 |   1 |           pp512 |         75.77 ± 0.40 |
+| qwen35 27B Q4_K - Small        |  14.54 GiB |    27.32 B | CUDA       |  47 |      12 |   1 |           tg128 |          6.47 ± 0.09 |
+| qwen35 27B Q4_K - Small        |  14.54 GiB |    27.32 B | CUDA       |  47 |      16 |   1 |           pp512 |       545.85 ± 13.60 |
+| qwen35 27B Q4_K - Small        |  14.54 GiB |    27.32 B | CUDA       |  47 |      16 |   1 |           tg128 |          7.77 ± 0.35 |
+| qwen35 27B Q4_K - Small        |  14.54 GiB |    27.32 B | CUDA       |  48 |       8 |   1 |           pp512 |        703.69 ± 6.25 |
+| qwen35 27B Q4_K - Small        |  14.54 GiB |    27.32 B | CUDA       |  48 |       8 |   1 |           tg128 |          7.92 ± 0.07 |
+| qwen35 27B Q4_K - Small        |  14.54 GiB |    27.32 B | CUDA       |  48 |      12 |   1 |           pp512 |       672.05 ± 40.94 |
+| qwen35 27B Q4_K - Small        |  14.54 GiB |    27.32 B | CUDA       |  48 |      12 |   1 |           tg128 |          7.93 ± 0.42 |
+| qwen35 27B Q4_K - Small        |  14.54 GiB |    27.32 B | CUDA       |  48 |      16 |   1 |           pp512 |       516.10 ± 12.10 |
+| qwen35 27B Q4_K - Small        |  14.54 GiB |    27.32 B | CUDA       |  48 |      16 |   1 |           tg128 |          6.40 ± 0.06 |
+| qwen35 27B Q4_K - Small        |  14.54 GiB |    27.32 B | CUDA       |  49 |       8 |   1 |           pp512 |         78.38 ± 0.22 |
+| qwen35 27B Q4_K - Small        |  14.54 GiB |    27.32 B | CUDA       |  49 |       8 |   1 |           tg128 |          6.47 ± 0.06 |
+| qwen35 27B Q4_K - Small        |  14.54 GiB |    27.32 B | CUDA       |  49 |      12 |   1 |           pp512 |         75.16 ± 3.10 |
+| qwen35 27B Q4_K - Small        |  14.54 GiB |    27.32 B | CUDA       |  49 |      12 |   1 |           tg128 |          6.82 ± 0.24 |
+| qwen35 27B Q4_K - Small        |  14.54 GiB |    27.32 B | CUDA       |  49 |      16 |   1 |           pp512 |         71.46 ± 0.39 |
+| qwen35 27B Q4_K - Small        |  14.54 GiB |    27.32 B | CUDA       |  49 |      16 |   1 |           tg128 |          7.71 ± 0.08 |
+
+build: 918fe468d (12843)

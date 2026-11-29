@@ -1,0 +1,98 @@
+cpu: AMD Ryzen 9 8940HX with Radeon Graphics         cores=16 logical=32
+=== A_t12_default ===
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 12199 MiB):
+  Device 0: NVIDIA GeForce RTX 5070 Ti Laptop GPU, compute capability 12.0, VMM: yes, VRAM: 12199 MiB
+load_backend: loaded CUDA backend from F:\llama.cpp\ggml-cuda.dll
+load_backend: loaded RPC backend from F:\llama.cpp\ggml-rpc.dll
+load_backend: loaded CPU backend from F:\llama.cpp\ggml-cpu-zen4.dll
+| model                          |       size |     params | backend    | ngl | threads |  fa |            test |                  t/s |
+| ------------------------------ | ---------: | ---------: | ---------- | --: | ------: | --: | --------------: | -------------------: |
+| qwen35 27B Q4_K - Small        |  14.54 GiB |    27.32 B | CUDA       |  48 |      12 |   1 |           pp512 |        313.83 ± 4.78 |
+| qwen35 27B Q4_K - Small        |  14.54 GiB |    27.32 B | CUDA       |  48 |      12 |   1 |           tg128 |          8.42 ± 0.03 |
+
+build: 918fe468d (12843)
+=== B_t8_ccd0_phys ===
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 12199 MiB):
+  Device 0: NVIDIA GeForce RTX 5070 Ti Laptop GPU, compute capability 12.0, VMM: yes, VRAM: 12199 MiB
+load_backend: loaded CUDA backend from F:\llama.cpp\ggml-cuda.dll
+load_backend: loaded RPC backend from F:\llama.cpp\ggml-rpc.dll
+load_backend: loaded CPU backend from F:\llama.cpp\ggml-cpu-zen4.dll
+| model                          |       size |     params | backend    | ngl | threads | cpu_mask   | cpu_strict |  fa |            test |                  t/s |
+| ------------------------------ | ---------: | ---------: | ---------- | --: | ------: | ---------- | ---------: | --: | --------------: | -------------------: |
+| qwen35 27B Q4_K - Small        |  14.54 GiB |    27.32 B | CUDA       |  48 |       8 | 0x5555     |          1 |   1 |           pp512 |        320.18 ± 2.51 |
+| qwen35 27B Q4_K - Small        |  14.54 GiB |    27.32 B | CUDA       |  48 |       8 | 0x5555     |          1 |   1 |           tg128 |          7.84 ± 0.18 |
+
+build: 918fe468d (12843)
+=== C_t12_phys_8+4 ===
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 12199 MiB):
+  Device 0: NVIDIA GeForce RTX 5070 Ti Laptop GPU, compute capability 12.0, VMM: yes, VRAM: 12199 MiB
+load_backend: loaded CUDA backend from F:\llama.cpp\ggml-cuda.dll
+load_backend: loaded RPC backend from F:\llama.cpp\ggml-rpc.dll
+load_backend: loaded CPU backend from F:\llama.cpp\ggml-cpu-zen4.dll
+| model                          |       size |     params | backend    | ngl | threads | cpu_mask   | cpu_strict |  fa |            test |                  t/s |
+| ------------------------------ | ---------: | ---------: | ---------- | --: | ------: | ---------- | ---------: | --: | --------------: | -------------------: |
+| qwen35 27B Q4_K - Small        |  14.54 GiB |    27.32 B | CUDA       |  48 |      12 | 0x555555   |          1 |   1 |           pp512 |        321.41 ± 2.79 |
+| qwen35 27B Q4_K - Small        |  14.54 GiB |    27.32 B | CUDA       |  48 |      12 | 0x555555   |          1 |   1 |           tg128 |          8.77 ± 0.09 |
+
+build: 918fe468d (12843)
+=== D_t16_phys_all ===
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 12199 MiB):
+  Device 0: NVIDIA GeForce RTX 5070 Ti Laptop GPU, compute capability 12.0, VMM: yes, VRAM: 12199 MiB
+load_backend: loaded CUDA backend from F:\llama.cpp\ggml-cuda.dll
+load_backend: loaded RPC backend from F:\llama.cpp\ggml-rpc.dll
+load_backend: loaded CPU backend from F:\llama.cpp\ggml-cpu-zen4.dll
+| model                          |       size |     params | backend    | ngl | cpu_mask   | cpu_strict |  fa |            test |                  t/s |
+| ------------------------------ | ---------: | ---------: | ---------- | --: | ---------- | ---------: | --: | --------------: | -------------------: |
+| qwen35 27B Q4_K - Small        |  14.54 GiB |    27.32 B | CUDA       |  48 | 0x55555555 |          1 |   1 |           pp512 |        319.85 ± 1.72 |
+| qwen35 27B Q4_K - Small        |  14.54 GiB |    27.32 B | CUDA       |  48 | 0x55555555 |          1 |   1 |           tg128 |          8.50 ± 0.36 |
+
+build: 918fe468d (12843)
+=== E_t16_ccd0_smt ===
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 12199 MiB):
+  Device 0: NVIDIA GeForce RTX 5070 Ti Laptop GPU, compute capability 12.0, VMM: yes, VRAM: 12199 MiB
+load_backend: loaded CUDA backend from F:\llama.cpp\ggml-cuda.dll
+load_backend: loaded RPC backend from F:\llama.cpp\ggml-rpc.dll
+load_backend: loaded CPU backend from F:\llama.cpp\ggml-cpu-zen4.dll
+| model                          |       size |     params | backend    | ngl | cpu_mask   | cpu_strict |  fa |            test |                  t/s |
+| ------------------------------ | ---------: | ---------: | ---------- | --: | ---------- | ---------: | --: | --------------: | -------------------: |
+| qwen35 27B Q4_K - Small        |  14.54 GiB |    27.32 B | CUDA       |  48 | 0xFFFF     |          1 |   1 |           pp512 |        317.93 ± 4.42 |
+| qwen35 27B Q4_K - Small        |  14.54 GiB |    27.32 B | CUDA       |  48 | 0xFFFF     |          1 |   1 |           tg128 |          7.79 ± 0.04 |
+
+build: 918fe468d (12843)
+=== F_t12_prio2 ===
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 12199 MiB):
+  Device 0: NVIDIA GeForce RTX 5070 Ti Laptop GPU, compute capability 12.0, VMM: yes, VRAM: 12199 MiB
+load_backend: loaded CUDA backend from F:\llama.cpp\ggml-cuda.dll
+load_backend: loaded RPC backend from F:\llama.cpp\ggml-rpc.dll
+load_backend: loaded CPU backend from F:\llama.cpp\ggml-cpu-zen4.dll
+| model                          |       size |     params | backend    | ngl | threads |  fa |            test |                  t/s |
+| ------------------------------ | ---------: | ---------: | ---------- | --: | ------: | --: | --------------: | -------------------: |
+| qwen35 27B Q4_K - Small        |  14.54 GiB |    27.32 B | CUDA       |  48 |      12 |   1 |           pp512 |        311.00 ± 7.19 |
+| qwen35 27B Q4_K - Small        |  14.54 GiB |    27.32 B | CUDA       |  48 |      12 |   1 |           tg128 |          8.49 ± 0.05 |
+
+build: 918fe468d (12843)
+=== G_t12_phys_8+4_poll100 ===
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 12199 MiB):
+  Device 0: NVIDIA GeForce RTX 5070 Ti Laptop GPU, compute capability 12.0, VMM: yes, VRAM: 12199 MiB
+load_backend: loaded CUDA backend from F:\llama.cpp\ggml-cuda.dll
+load_backend: loaded RPC backend from F:\llama.cpp\ggml-rpc.dll
+load_backend: loaded CPU backend from F:\llama.cpp\ggml-cpu-zen4.dll
+| model                          |       size |     params | backend    | ngl | threads | cpu_mask   | cpu_strict |       poll |  fa |            test |                  t/s |
+| ------------------------------ | ---------: | ---------: | ---------- | --: | ------: | ---------- | ---------: | ---------: | --: | --------------: | -------------------: |
+| qwen35 27B Q4_K - Small        |  14.54 GiB |    27.32 B | CUDA       |  48 |      12 | 0x555555   |          1 |        100 |   1 |           pp512 |        320.20 ± 2.18 |
+| qwen35 27B Q4_K - Small        |  14.54 GiB |    27.32 B | CUDA       |  48 |      12 | 0x555555   |          1 |        100 |   1 |           tg128 |          8.84 ± 0.07 |
+
+build: 918fe468d (12843)
+=== A2_t12_default_again ===
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 12199 MiB):
+  Device 0: NVIDIA GeForce RTX 5070 Ti Laptop GPU, compute capability 12.0, VMM: yes, VRAM: 12199 MiB
+load_backend: loaded CUDA backend from F:\llama.cpp\ggml-cuda.dll
+load_backend: loaded RPC backend from F:\llama.cpp\ggml-rpc.dll
+load_backend: loaded CPU backend from F:\llama.cpp\ggml-cpu-zen4.dll
+| model                          |       size |     params | backend    | ngl | threads |  fa |            test |                  t/s |
+| ------------------------------ | ---------: | ---------: | ---------- | --: | ------: | --: | --------------: | -------------------: |
+| qwen35 27B Q4_K - Small        |  14.54 GiB |    27.32 B | CUDA       |  48 |      12 |   1 |           pp512 |        321.20 ± 3.32 |
+| qwen35 27B Q4_K - Small        |  14.54 GiB |    27.32 B | CUDA       |  48 |      12 |   1 |           tg128 |          8.55 ± 0.08 |
+
+build: 918fe468d (12843)
+done

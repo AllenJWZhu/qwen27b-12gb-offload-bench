@@ -1,0 +1,78 @@
+=== ngl 48 ot [] ===
+.\llama-bench.exe : ggml_cuda_init: found 1 CUDA devices (Total VRAM: 12199 MiB):
+At line:5 char:3
++   .\llama-bench.exe @a 2>&1 | Tee-Object -Append F:\bench\round4.txt
++   ~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (ggml_cuda_init:...AM: 12199 MiB)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  Device 0: NVIDIA GeForce RTX 5070 Ti Laptop GPU, compute capability 12.0, VMM: yes, VRAM: 12199 MiB
+load_backend: loaded CUDA backend from F:\llama.cpp\ggml-cuda.dll
+load_backend: loaded RPC backend from F:\llama.cpp\ggml-rpc.dll
+load_backend: loaded CPU backend from F:\llama.cpp\ggml-cpu-zen4.dll
+| model                          |       size |     params | backend    | ngl | threads |  fa |            test |                  t/s |
+| ------------------------------ | ---------: | ---------: | ---------- | --: | ------: | --: | --------------: | -------------------: |
+| qwen35 27B Q4_K - Small        |  14.54 GiB |    27.32 B | CUDA       |  48 |      12 |   1 |           pp512 |        310.67 ± 2.40 |
+| qwen35 27B Q4_K - Small        |  14.54 GiB |    27.32 B | CUDA       |  48 |      12 |   1 |           tg128 |          8.71 ± 0.27 |
+
+build: 918fe468d (12843)
+=== ngl 49 ot [blk\.64\.=CPU] ===
+.\llama-bench.exe : ggml_cuda_init: found 1 CUDA devices (Total VRAM: 12199 MiB):
+At line:5 char:3
++   .\llama-bench.exe @a 2>&1 | Tee-Object -Append F:\bench\round4.txt
++   ~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (ggml_cuda_init:...AM: 12199 MiB)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  Device 0: NVIDIA GeForce RTX 5070 Ti Laptop GPU, compute capability 12.0, VMM: yes, VRAM: 12199 MiB
+load_backend: loaded CUDA backend from F:\llama.cpp\ggml-cuda.dll
+load_backend: loaded RPC backend from F:\llama.cpp\ggml-rpc.dll
+load_backend: loaded CPU backend from F:\llama.cpp\ggml-cpu-zen4.dll
+ggml_backend_cuda_buffer_type_alloc_buffer: allocating 525.00 MiB on device 0: cudaMalloc failed: out of memory
+ggml_gallocr_reserve_n_impl: failed to allocate CUDA0 buffer of size 550506496
+graph_reserve: failed to allocate compute buffers
+llama_init_from_model: failed to initialize the context: failed to allocate compute pp buffers
+llama_bench: error: failed to create context with model 
+'<model>.gguf'
+| model                          |       size |     params | backend    | ngl | threads |  fa | ot                    |            test |                  t/s |
+| ------------------------------ | ---------: | ---------: | ---------- | --: | ------: | --: | --------------------- | --------------: | -------------------: |
+=== ngl 50 ot [blk\.64\.=CPU] ===
+.\llama-bench.exe : ggml_cuda_init: found 1 CUDA devices (Total VRAM: 12199 MiB):
+At line:5 char:3
++   .\llama-bench.exe @a 2>&1 | Tee-Object -Append F:\bench\round4.txt
++   ~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (ggml_cuda_init:...AM: 12199 MiB)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  Device 0: NVIDIA GeForce RTX 5070 Ti Laptop GPU, compute capability 12.0, VMM: yes, VRAM: 12199 MiB
+load_backend: loaded CUDA backend from F:\llama.cpp\ggml-cuda.dll
+load_backend: loaded RPC backend from F:\llama.cpp\ggml-rpc.dll
+load_backend: loaded CPU backend from F:\llama.cpp\ggml-cpu-zen4.dll
+ggml_backend_cuda_buffer_type_alloc_buffer: allocating 525.00 MiB on device 0: cudaMalloc failed: out of memory
+ggml_gallocr_reserve_n_impl: failed to allocate CUDA0 buffer of size 550506496
+graph_reserve: failed to allocate compute buffers
+llama_init_from_model: failed to initialize the context: failed to allocate compute pp buffers
+llama_bench: error: failed to create context with model 
+'<model>.gguf'
+| model                          |       size |     params | backend    | ngl | threads |  fa | ot                    |            test |                  t/s |
+| ------------------------------ | ---------: | ---------: | ---------- | --: | ------: | --: | --------------------- | --------------: | -------------------: |
+=== ngl 51 ot [blk\.64\.=CPU] ===
+.\llama-bench.exe : ggml_cuda_init: found 1 CUDA devices (Total VRAM: 12199 MiB):
+At line:5 char:3
++   .\llama-bench.exe @a 2>&1 | Tee-Object -Append F:\bench\round4.txt
++   ~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (ggml_cuda_init:...AM: 12199 MiB)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  Device 0: NVIDIA GeForce RTX 5070 Ti Laptop GPU, compute capability 12.0, VMM: yes, VRAM: 12199 MiB
+load_backend: loaded CUDA backend from F:\llama.cpp\ggml-cuda.dll
+load_backend: loaded RPC backend from F:\llama.cpp\ggml-rpc.dll
+load_backend: loaded CPU backend from F:\llama.cpp\ggml-cpu-zen4.dll
+ggml_backend_cuda_buffer_type_alloc_buffer: allocating 525.00 MiB on device 0: cudaMalloc failed: out of memory
+ggml_gallocr_reserve_n_impl: failed to allocate CUDA0 buffer of size 550506496
+graph_reserve: failed to allocate compute buffers
+llama_init_from_model: failed to initialize the context: failed to allocate compute pp buffers
+llama_bench: error: failed to create context with model 
+'<model>.gguf'
+| model                          |       size |     params | backend    | ngl | threads |  fa | ot                    |            test |                  t/s |
+| ------------------------------ | ---------: | ---------: | ---------- | --: | ------: | --: | --------------------- | --------------: | -------------------: |

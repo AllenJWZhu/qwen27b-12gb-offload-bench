@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Local benchmark run outputs (tracked published data lives under results/)
+bench_out/
+server_*.log
+/results.csv
+/outputs.json
+/round*.txt
+scripts/results.csv
+scripts/outputs.json
+
+# OS
+.DS_Store
+Thumbs.db
